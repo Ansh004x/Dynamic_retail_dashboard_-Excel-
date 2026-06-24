@@ -1,5 +1,3 @@
-# Dynamic_retail_dashboard_-Excel-
-Dynamic Retail Dashboard in Excel
 # Dynamic Retail Sales Dashboard
 
 ## Project Overview
